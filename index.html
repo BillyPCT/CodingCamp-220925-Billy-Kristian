@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                😊
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" onclick="showHome()">Home</a></li>
+                <li><a href="#" onclick="showProfile()">Our Profile</a></li>
+                <li><a href="#" onclick="showPortfolio()">Portfolio</a></li>
+                <li><a href="#" onclick="showContact()">Message Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home-page" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 id="welcome-message">Hi Guest, Welcome To Website</h1>
+                <p>We develop websites with great performance</p>
+                <div class="hero-stats">
+                    <span>1,546,678</span>
+                    <small>Happy Clients</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Headquarters Section -->
+        <section class="headquarters">
+            <div class="container">
+                <h2>Our Headquarter</h2>
+                <div class="hq-grid">
+                    <div class="hq-item">
+                        <div class="hq-circle"></div>
+                        <h3>Jakarta</h3>
+                    </div>
+                    <div class="hq-item">
+                        <div class="hq-circle"></div>
+                        <h3>Bandung</h3>
+                    </div>
+                    <div class="hq-item">
+                        <div class="hq-circle"></div>
+                        <h3>Surabaya</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form">
+            <div class="container">
+                <h2>Message Us</h2>
+                <div class="form-container">
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <label for="nama">Nama</label>
+                            <input type="text" id="nama" name="nama" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Lahir</label>
+                            <input type="date" id="tanggal" name="tanggal" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Jenis Kelamin</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+                                <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="pesan">Pesan</label>
+                            <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit">Submit</button>
+                    </form>
+                    
+                    <div class="form-info">
+                        <h3>Current Info</h3>
+                        <p><strong>Current time:</strong> <span id="current-time"></span></p>
+                        <p><strong>Tanggal Lahir:</strong> <span id="birth-display">31/11/1995</span></p>
+                        <p><strong>Jenis Kelamin:</strong> <span id="gender-display">Laki - Laki</span></p>
+                        <p><strong>Pesan:</strong> <span id="message-display">Halo Semua dari Website</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Profile Page -->
+    <div id="profile-page" class="page">
+        <!-- Photo Banner -->
+        <section class="photo-banner">
+            <div class="banner-overlay">
+                <div class="banner-content">
+                    <h1>Our Company Profile</h1>
+                    <p>Excellence in Digital Solutions</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Company -->
+        <section class="about-company">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>About The Company</h2>
+                        <p>We are a leading technology company specializing in web development and digital solutions. Founded in 2010, we have been providing innovative solutions to businesses across Indonesia and Southeast Asia.</p>
+                        <p>Our team consists of experienced developers, designers, and digital strategists who are passionate about creating exceptional digital experiences. We pride ourselves on delivering high-quality solutions that drive business growth and success.</p>
+                        <div class="company-stats">
+                            <div class="stat-item">
+                                <h3>500+</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>50+</h3>
+                                <p>Team Members</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>10+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <span>Company Image</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Mission -->
+        <section class="vision-mission">
+            <div class="container">
+                <div class="vm-grid">
+                    <div class="vision">
+                        <div class="vm-icon">👁️</div>
+                        <h2>Our Vision</h2>
+                        <p>To become the leading technology partner in Southeast Asia, empowering businesses through innovative digital solutions and creating a positive impact on society through technology.</p>
+                    </div>
+                    <div class="mission">
+                        <div class="vm-icon">🎯</div>
+                        <h2>Our Mission</h2>
+                        <ul>
+                            <li>Deliver exceptional web development and digital solutions</li>
+                            <li>Foster innovation and creativity in every project</li>
+                            <li>Build long-term partnerships with our clients</li>
+                            <li>Continuously improve our skills and knowledge</li>
+                            <li>Contribute to the growth of Indonesia's digital economy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Form Result Modal -->
+    <div id="resultModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Form Submission Result</h2>
+            <div id="formResult"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Created By Billy Kristian</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
